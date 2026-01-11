@@ -1,0 +1,22 @@
+ACME Corporation Information Security Policy
+
+1. Password Requirements
+All passwords must be at least 12 characters long and include uppercase letters, lowercase letters, numbers, and special characters. Passwords must be changed every 90 days. Password sharing is strictly prohibited.
+
+2. Access Control
+Access to systems and data is granted based on the principle of least privilege. Employees only receive access necessary for their job functions. Access reviews are conducted quarterly by department managers.
+
+3. Data Classification
+Data is classified as Public, Internal, Confidential, or Restricted. Restricted data includes customer PII, financial records, and trade secrets. Restricted data must be encrypted both in transit and at rest.
+
+4. Incident Response
+Security incidents must be reported to the Security Operations Center (SOC) within 1 hour of discovery. The incident response team will investigate and contain the threat. All employees must participate in quarterly security drills.
+
+5. Mobile Device Policy
+Company-issued mobile devices must have remote wipe capability enabled. Personal devices accessing company email must be enrolled in the Mobile Device Management (MDM) system. Lost or stolen devices must be reported immediately.
+
+6. Third-Party Vendor Security
+All vendors with access to company systems must complete a security assessment. Vendors must sign a Business Associate Agreement (BAA) and comply with our security standards. Vendor access is reviewed annually.
+
+7. Physical Security
+Office access requires badge authentication. Visitors must sign in and be escorted at all times. Sensitive documents must be stored in locked cabinets when not in use. Clean desk policy is mandatory for all employees.

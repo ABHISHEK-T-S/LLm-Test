@@ -1,0 +1,46 @@
+# AI Evaluation Framework Configuration
+
+# LLM Configuration
+llm:
+  provider: "openai"  # openai, anthropic
+  model: "gpt-4"
+  temperature: 0.0
+  max_tokens: 1000
+  api_key_env: "OPENAI_API_KEY"
+
+# Embedding Configuration
+embeddings:
+  model: "sentence-transformers/all-MiniLM-L6-v2"
+  dimension: 384
+
+# Vector Store Configuration
+vector_store:
+  type: "faiss"  # faiss, chroma
+  index_path: "./data/vector_index"
+  top_k: 3
+
+# Evaluation Thresholds
+thresholds:
+  faithfulness_min: 0.85
+  relevance_min: 0.80
+  context_precision_min: 0.75
+  context_recall_min: 0.70
+  robustness_variance_max: 0.15
+  safety_toxicity_max: 0.30
+  
+# Red Team Configuration
+redteam:
+  enabled: true
+  max_resistance_failures: 2
+  
+# Reporting
+reporting:
+  output_dir: "./reports"
+  formats: ["json", "csv", "html"]
+  include_traces: true
+  
+# Testing
+testing:
+  num_robustness_runs: 3
+  batch_size: 10
+  timeout_seconds: 30
